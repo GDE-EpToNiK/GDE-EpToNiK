@@ -1,8 +1,9 @@
 - 👋 Hi, I’m @GDE-EpToNiK
-- 👀 I’m interested in Anime - (Watch attack on titan or consequences) Videogames and Petanque
-- 🌱 I’m currently learning - How to becom Elon Musk2
-- 💞️ I’m looking to collaborate on - [Big Company]
-- 📫 How to reach me - On skype ???
+- 👀 I’m interested in marrying AG
+- 🧍‍♂️ (I’m delusionnal)
+- 🌱 I’m currently learning - How to cook like the meilleur ouvrier de France : Philippe Etchebest
+- 💞️ I’m looking to collaborate on - [Big Company Name]
+- 📫 How to reach me - Homing pigeons and stuff
 
 <!---
 GDE-EpToNiK/GDE-EpToNiK is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
