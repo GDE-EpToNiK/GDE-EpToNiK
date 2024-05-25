@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @GDE-EpToNiK
-- 👀 I’m interested in marrying AG
 - 🧍‍♂️ (I’m delusionnal)
 - 🌱 I’m currently learning - How to cook like the meilleur ouvrier de France : Philippe Etchebest
 - 💞️ I’m looking to collaborate on - [Big Company Name]
